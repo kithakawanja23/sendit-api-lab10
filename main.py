@@ -353,7 +353,7 @@ def student_portal():
     '''
 
 # ==========================================
-# 7. Monitoring Endpoints
+# 7. Monitoring Endpoints (Lab 10)
 # ==========================================
 @app.get("/health")
 def health_check():
