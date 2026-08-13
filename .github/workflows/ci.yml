@@ -44,7 +44,7 @@ jobs:
 
       - name: Run Linters (Ruff)
         run: |
-          ruff check . || true
+          ruff check . --exit-zero || true
 
       - name: Run Tests with Coverage
         env:
