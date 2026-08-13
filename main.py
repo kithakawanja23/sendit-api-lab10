@@ -8,6 +8,7 @@ from typing import List, Optional
 
 import psutil
 from fastapi import FastAPI, Depends, HTTPException, status, Request
+from fastapi.responses import HTMLResponse
 from fastapi.security import OAuth2PasswordBearer, OAuth2PasswordRequestForm
 from pydantic import BaseModel, EmailStr, Field
 from sqlmodel import Field as SQLField, SQLModel, Session, create_engine, select
@@ -135,7 +136,52 @@ async def log_requests(request: Request, call_next):
     return response
 
 # ==========================================
-# 6. Monitoring Endpoints (Lab 10)
+# 6. Coursework Submissions Directory (Portal)
+# ==========================================
+LESSON_SERVERS = {
+    "Lesson 1": "https://your-lesson-1.onrender.com/docs",
+    "Lesson 2": "https://your-lesson-2.onrender.com/docs",
+    "Lesson 3": "https://your-lesson-3.onrender.com/docs",
+    "Lesson 4": "https://your-lesson-4.onrender.com/docs",
+    "Lesson 5": "https://your-lesson-5.onrender.com/docs",
+    "Lesson 6": "https://your-lesson-6.onrender.com/docs",
+    "Lesson 7": "https://your-lesson-7.onrender.com/docs",
+    "Lesson 8": "https://your-lesson-8.onrender.com/docs",
+    "Lesson 9": "https://your-lesson-9.onrender.com/docs",
+    "Lesson 10": "https://your-lesson-10.onrender.com/docs",
+    "Lesson 11": "/docs"  # Opens Swagger UI for this deployment
+}
+
+@app.get("/", response_class=HTMLResponse, include_in_schema=False)
+def student_portal():
+    links_html = ""
+    for name, url in LESSON_SERVERS.items():
+        links_html += f'''
+        <div style="margin-bottom: 12px; padding: 14px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; border-left: 4px solid #2563eb;">
+            <strong style="font-size: 1.1em; color: #0f172a;">{name}</strong><br>
+            <a href="{url}" target="_blank" style="color: #2563eb; text-decoration: none; font-weight: bold;">
+                Open {name} API Docs &rarr;
+            </a>
+        </div>
+        '''
+
+    return f'''
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>Coursework Submissions Directory</title>
+    </head>
+    <body style="font-family: sans-serif; max-width: 650px; margin: 40px auto; background-color: #f8fafc; padding: 20px;">
+        <h2 style="color: #0f172a;">Coursework Submissions Directory</h2>
+        <p style="color: #475569;">Click any lesson below to view its live Render deployment and interactive API documentation.</p>
+        <hr style="margin-bottom: 20px; border: 0; border-top: 1px solid #e2e8f0;">
+        {links_html}
+    </body>
+    </html>
+    '''
+
+# ==========================================
+# 7. Monitoring Endpoints (Lab 10)
 # ==========================================
 @app.get("/health")
 def health_check():
@@ -161,7 +207,7 @@ def get_metrics():
     }
 
 # ==========================================
-# 7. Authentication Endpoints
+# 8. Authentication Endpoints
 # ==========================================
 @app.post("/register", response_model=UserRead, status_code=status.HTTP_201_CREATED)
 def register(user_in: UserCreate, session: Session = Depends(get_session)):
@@ -211,7 +257,7 @@ def list_users(current_user: User = Depends(get_current_user), session: Session 
     return session.exec(select(User)).all()
 
 # ==========================================
-# 8. Product CRUD Endpoints
+# 9. Product CRUD Endpoints
 # ==========================================
 @app.post("/products", response_model=Product, status_code=status.HTTP_201_CREATED)
 def create_product(
