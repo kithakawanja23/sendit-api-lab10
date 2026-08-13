@@ -1,0 +1,234 @@
+2026-08-13 04:58:38,790 - sendit_api - INFO - GET /non-existent-endpoint - Status: 404 - Time: 0.000s
+2026-08-13 04:58:38,794 - httpx - INFO - HTTP Request: GET http://testserver/non-existent-endpoint "HTTP/1.1 404 Not Found"
+2026-08-13 04:58:38,812 - sendit_api - INFO - GET /products - Status: 401 - Time: 0.005s
+2026-08-13 04:58:38,817 - httpx - INFO - HTTP Request: GET http://testserver/products "HTTP/1.1 401 Unauthorized"
+2026-08-13 05:04:22,830 - sendit_api - INFO - POST /register - Status: 201 - Time: 0.033s
+2026-08-13 05:04:22,833 - httpx - INFO - HTTP Request: POST http://testserver/register "HTTP/1.1 201 Created"
+2026-08-13 05:04:22,861 - sendit_api - INFO - POST /register - Status: 201 - Time: 0.013s
+2026-08-13 05:04:22,863 - httpx - INFO - HTTP Request: POST http://testserver/register "HTTP/1.1 201 Created"
+2026-08-13 05:04:22,871 - sendit_api - INFO - POST /register - Status: 409 - Time: 0.005s
+2026-08-13 05:04:22,875 - httpx - INFO - HTTP Request: POST http://testserver/register "HTTP/1.1 409 Conflict"
+2026-08-13 05:04:22,901 - sendit_api - INFO - POST /register - Status: 201 - Time: 0.011s
+2026-08-13 05:04:22,904 - httpx - INFO - HTTP Request: POST http://testserver/register "HTTP/1.1 201 Created"
+2026-08-13 05:04:22,919 - sendit_api - INFO - POST /login - Status: 200 - Time: 0.010s
+2026-08-13 05:04:22,923 - httpx - INFO - HTTP Request: POST http://testserver/login "HTTP/1.1 200 OK"
+2026-08-13 05:04:22,949 - sendit_api - INFO - POST /register - Status: 201 - Time: 0.014s
+2026-08-13 05:04:22,952 - httpx - INFO - HTTP Request: POST http://testserver/register "HTTP/1.1 201 Created"
+2026-08-13 05:04:22,966 - sendit_api - INFO - POST /login - Status: 401 - Time: 0.008s
+2026-08-13 05:04:22,968 - httpx - INFO - HTTP Request: POST http://testserver/login "HTTP/1.1 401 Unauthorized"
+2026-08-13 05:04:22,983 - sendit_api - INFO - GET /non-existent-endpoint - Status: 404 - Time: 0.000s
+2026-08-13 05:04:22,985 - httpx - INFO - HTTP Request: GET http://testserver/non-existent-endpoint "HTTP/1.1 404 Not Found"
+2026-08-13 05:04:23,000 - sendit_api - INFO - GET /products - Status: 401 - Time: 0.001s
+2026-08-13 05:04:23,003 - httpx - INFO - HTTP Request: GET http://testserver/products "HTTP/1.1 401 Unauthorized"
+2026-08-13 05:04:23,030 - sendit_api - INFO - POST /register - Status: 201 - Time: 0.013s
+2026-08-13 05:04:23,033 - httpx - INFO - HTTP Request: POST http://testserver/register "HTTP/1.1 201 Created"
+2026-08-13 05:04:23,048 - sendit_api - INFO - POST /login - Status: 200 - Time: 0.011s
+2026-08-13 05:04:23,051 - httpx - INFO - HTTP Request: POST http://testserver/login "HTTP/1.1 200 OK"
+2026-08-13 05:04:23,074 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.017s
+2026-08-13 05:04:23,076 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:23,091 - sendit_api - INFO - PATCH /products/1 - Status: 200 - Time: 0.011s
+2026-08-13 05:04:23,094 - httpx - INFO - HTTP Request: PATCH http://testserver/products/1 "HTTP/1.1 200 OK"
+2026-08-13 05:04:23,104 - sendit_api - INFO - DELETE /products/1 - Status: 204 - Time: 0.007s
+2026-08-13 05:04:23,107 - httpx - INFO - HTTP Request: DELETE http://testserver/products/1 "HTTP/1.1 204 No Content"
+2026-08-13 05:04:23,115 - sendit_api - INFO - GET /products/1 - Status: 404 - Time: 0.004s
+2026-08-13 05:04:23,117 - httpx - INFO - HTTP Request: GET http://testserver/products/1 "HTTP/1.1 404 Not Found"
+2026-08-13 05:04:23,144 - sendit_api - INFO - POST /register - Status: 201 - Time: 0.013s
+2026-08-13 05:04:23,147 - httpx - INFO - HTTP Request: POST http://testserver/register "HTTP/1.1 201 Created"
+2026-08-13 05:04:23,161 - sendit_api - INFO - POST /login - Status: 200 - Time: 0.011s
+2026-08-13 05:04:23,163 - httpx - INFO - HTTP Request: POST http://testserver/login "HTTP/1.1 200 OK"
+2026-08-13 05:04:24,174 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.008s
+2026-08-13 05:04:24,177 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,186 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,189 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,198 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,201 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,211 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,213 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,223 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,225 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,235 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.007s
+2026-08-13 05:04:24,238 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,247 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,250 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,260 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,262 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,271 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,274 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,283 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,285 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,295 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,298 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,307 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,309 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,318 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,321 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,330 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,333 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,343 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.007s
+2026-08-13 05:04:24,345 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,355 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,357 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,366 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,369 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,379 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,381 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,390 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,392 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,402 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,405 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,414 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,417 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,427 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,429 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,441 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.009s
+2026-08-13 05:04:24,444 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,454 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.007s
+2026-08-13 05:04:24,457 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,467 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.007s
+2026-08-13 05:04:24,470 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,485 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.009s
+2026-08-13 05:04:24,489 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,504 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.009s
+2026-08-13 05:04:24,507 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,518 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.007s
+2026-08-13 05:04:24,521 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,533 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.007s
+2026-08-13 05:04:24,536 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,548 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.007s
+2026-08-13 05:04:24,551 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,562 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.007s
+2026-08-13 05:04:24,565 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,577 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.008s
+2026-08-13 05:04:24,580 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,593 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.009s
+2026-08-13 05:04:24,596 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,607 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.008s
+2026-08-13 05:04:24,610 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,629 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.015s
+2026-08-13 05:04:24,632 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,644 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.007s
+2026-08-13 05:04:24,646 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,658 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.008s
+2026-08-13 05:04:24,661 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,675 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.009s
+2026-08-13 05:04:24,678 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,688 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.007s
+2026-08-13 05:04:24,691 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,700 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,702 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,712 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,714 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,724 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,726 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,735 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,738 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,747 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,749 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,761 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.008s
+2026-08-13 05:04:24,763 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,773 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.007s
+2026-08-13 05:04:24,775 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,784 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,787 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,797 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,799 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,810 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,812 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,822 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.007s
+2026-08-13 05:04:24,825 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,833 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,836 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,846 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,848 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,858 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,860 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,869 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,872 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,882 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.007s
+2026-08-13 05:04:24,884 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,894 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,897 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,906 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,908 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,917 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,920 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,929 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,932 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,942 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.007s
+2026-08-13 05:04:24,944 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,954 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,956 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,965 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,968 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,979 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:24,981 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:24,991 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.007s
+2026-08-13 05:04:24,993 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:25,003 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.007s
+2026-08-13 05:04:25,007 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:25,017 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.007s
+2026-08-13 05:04:25,020 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:25,030 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:25,032 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:25,042 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:25,044 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:25,054 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.007s
+2026-08-13 05:04:25,057 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:25,066 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:25,068 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:25,078 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:25,080 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:25,090 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:25,092 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:25,101 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:25,104 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:25,113 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.006s
+2026-08-13 05:04:25,115 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:25,125 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.007s
+2026-08-13 05:04:25,128 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:25,151 - sendit_api - INFO - POST /register - Status: 201 - Time: 0.008s
+2026-08-13 05:04:25,156 - httpx - INFO - HTTP Request: POST http://testserver/register "HTTP/1.1 201 Created"
+2026-08-13 05:04:25,168 - sendit_api - INFO - POST /login - Status: 200 - Time: 0.007s
+2026-08-13 05:04:25,171 - httpx - INFO - HTTP Request: POST http://testserver/login "HTTP/1.1 200 OK"
+2026-08-13 05:04:25,184 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.007s
+2026-08-13 05:04:25,188 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:25,212 - sendit_api - INFO - POST /register - Status: 201 - Time: 0.012s
+2026-08-13 05:04:25,214 - httpx - INFO - HTTP Request: POST http://testserver/register "HTTP/1.1 201 Created"
+2026-08-13 05:04:25,228 - sendit_api - INFO - POST /login - Status: 200 - Time: 0.010s
+2026-08-13 05:04:25,231 - httpx - INFO - HTTP Request: POST http://testserver/login "HTTP/1.1 200 OK"
+2026-08-13 05:04:25,246 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.011s
+2026-08-13 05:04:25,248 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:25,260 - sendit_api - INFO - GET /products - Status: 200 - Time: 0.009s
+2026-08-13 05:04:25,262 - httpx - INFO - HTTP Request: GET http://testserver/products "HTTP/1.1 200 OK"
+2026-08-13 05:04:25,284 - sendit_api - INFO - POST /register - Status: 201 - Time: 0.007s
+2026-08-13 05:04:25,288 - httpx - INFO - HTTP Request: POST http://testserver/register "HTTP/1.1 201 Created"
+2026-08-13 05:04:25,301 - sendit_api - INFO - POST /login - Status: 200 - Time: 0.007s
+2026-08-13 05:04:25,305 - httpx - INFO - HTTP Request: POST http://testserver/login "HTTP/1.1 200 OK"
+2026-08-13 05:04:25,321 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.009s
+2026-08-13 05:04:25,324 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:25,334 - sendit_api - INFO - GET /products/1 - Status: 200 - Time: 0.006s
+2026-08-13 05:04:25,337 - httpx - INFO - HTTP Request: GET http://testserver/products/1 "HTTP/1.1 200 OK"
+2026-08-13 05:04:25,361 - sendit_api - INFO - POST /register - Status: 201 - Time: 0.012s
+2026-08-13 05:04:25,363 - httpx - INFO - HTTP Request: POST http://testserver/register "HTTP/1.1 201 Created"
+2026-08-13 05:04:25,378 - sendit_api - INFO - POST /login - Status: 200 - Time: 0.011s
+2026-08-13 05:04:25,380 - httpx - INFO - HTTP Request: POST http://testserver/login "HTTP/1.1 200 OK"
+2026-08-13 05:04:25,393 - sendit_api - INFO - GET /products/99999 - Status: 404 - Time: 0.008s
+2026-08-13 05:04:25,395 - httpx - INFO - HTTP Request: GET http://testserver/products/99999 "HTTP/1.1 404 Not Found"
+2026-08-13 05:04:25,420 - sendit_api - INFO - POST /register - Status: 201 - Time: 0.009s
+2026-08-13 05:04:25,423 - httpx - INFO - HTTP Request: POST http://testserver/register "HTTP/1.1 201 Created"
+2026-08-13 05:04:25,435 - sendit_api - INFO - POST /login - Status: 200 - Time: 0.007s
+2026-08-13 05:04:25,439 - httpx - INFO - HTTP Request: POST http://testserver/login "HTTP/1.1 200 OK"
+2026-08-13 05:04:25,451 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.007s
+2026-08-13 05:04:25,455 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:25,467 - sendit_api - INFO - PATCH /products/1 - Status: 200 - Time: 0.007s
+2026-08-13 05:04:25,469 - httpx - INFO - HTTP Request: PATCH http://testserver/products/1 "HTTP/1.1 200 OK"
+2026-08-13 05:04:25,495 - sendit_api - INFO - POST /register - Status: 201 - Time: 0.013s
+2026-08-13 05:04:25,497 - httpx - INFO - HTTP Request: POST http://testserver/register "HTTP/1.1 201 Created"
+2026-08-13 05:04:25,512 - sendit_api - INFO - POST /login - Status: 200 - Time: 0.011s
+2026-08-13 05:04:25,514 - httpx - INFO - HTTP Request: POST http://testserver/login "HTTP/1.1 200 OK"
+2026-08-13 05:04:25,528 - sendit_api - INFO - POST /products - Status: 201 - Time: 0.010s
+2026-08-13 05:04:25,530 - httpx - INFO - HTTP Request: POST http://testserver/products "HTTP/1.1 201 Created"
+2026-08-13 05:04:25,543 - sendit_api - INFO - DELETE /products/1 - Status: 204 - Time: 0.010s
+2026-08-13 05:04:25,546 - httpx - INFO - HTTP Request: DELETE http://testserver/products/1 "HTTP/1.1 204 No Content"
+2026-08-13 05:04:25,555 - sendit_api - INFO - GET /products/1 - Status: 404 - Time: 0.006s
+2026-08-13 05:04:25,558 - httpx - INFO - HTTP Request: GET http://testserver/products/1 "HTTP/1.1 404 Not Found"
